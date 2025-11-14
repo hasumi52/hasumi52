@@ -1,0 +1,53 @@
+word,definition,synonym,antonym,word_family,chinese,difficulty,category
+ephemeral,lasting a very short time,transient,permanent,ephemera;ephemeron,短暂的,7,academic
+ubiquitous,present everywhere,omnipresent,rare,ubiquity;ubiquitously,无处不在的,6,academic
+tenacious,holding firmly to something,persistent,yielding,tenacity;tenaciously,坚韧的,6,academic
+ameliorate,make something bad better,improve,worsen,amelioration;ameliorative,改善,8,academic
+placate,make someone less angry,appease,provoke,placation;placatory,安抚,7,academic
+candid,truthful and straightforward,frank,dishonest,candidly;candidness,坦率的,5,academic
+languid,displaying a lack of energy,lethargic,energetic,languidly;languidness,倦怠的,7,academic
+copious,abundant in supply,plentiful,scarce,copiously;copiousness,丰富的,6,academic
+austere,severe or strict in manner,stern,lenient,austerely;austerity,严厉的,7,academic
+eloquent,fluent or persuasive in speaking,articulate,inarticulate,eloquently;eloquence,雄辩的,6,academic
+meticulous,showing great attention to detail,careful,careless,meticulously;meticulousness,一丝不苟的,6,academic
+pragmatic,dealing with things realistically,practical,idealistic,pragmatically;pragmatism,务实的,5,academic
+benevolent,well meaning and kindly,kind,malevolent,benevolently;benevolence,仁慈的,6,academic
+volatile,liable to change rapidly,unstable,stable,volatility,易变的,7,academic
+ambiguous,open to more than one interpretation,vague,clear,ambiguously;ambiguity,模糊的,6,academic
+diligent,showing care in one's work,hardworking,lazy,diligently;diligence,勤奋的,5,academic
+profound,very great or intense,deep,shallow,profoundly;profundity,深刻的,6,academic
+obsolete,no longer in use,outdated,current,obsolescence,过时的,6,academic
+resilient,able to recover quickly,flexible,fragile,resiliently;resilience,有韧性的,6,academic
+diverse,showing great variety,varied,uniform,diversely;diversity,多样的,4,academic
+scrutinize,examine closely and thoroughly,inspect,ignore,scrutiny,仔细检查,7,academic
+concise,giving information clearly,brief,verbose,concisely;conciseness,简洁的,5,academic
+innovative,featuring new methods,creative,conventional,innovatively;innovation,创新的,5,business
+strategic,relating to long-term goals,tactical,unplanned,strategically;strategy,战略的,5,business
+efficient,achieving maximum productivity,effective,wasteful,efficiently;efficiency,高效的,4,business
+collaborate,work jointly on an activity,cooperate,compete,collaboration;collaborative,合作,4,business
+implement,put a decision into effect,execute,abandon,implementation,实施,5,business
+optimize,make the best use of,maximize,worsen,optimization;optimal,优化,6,business
+allocate,distribute resources,assign,withhold,allocation,分配,5,business
+facilitate,make an action easier,ease,hinder,facilitation;facilitator,促进,6,business
+leverage,use something to maximum advantage,utilize,waste,leveraging,利用,6,business
+substantial,of considerable importance,significant,trivial,substantially,重大的,5,business
+comprehensive,complete and including everything,thorough,incomplete,comprehensively,全面的,5,business
+prominent,important and famous,notable,obscure,prominently;prominence,突出的,5,business
+viable,capable of working successfully,feasible,impractical,viability,可行的,6,business
+crucial,of great importance,critical,trivial,crucially,至关重要的,5,business
+consistent,acting the same way over time,steady,erratic,consistently;consistency,一致的,4,business
+dynamic,characterized by constant change,active,static,dynamically;dynamics,动态的,5,business
+accelerate,increase speed of development,speed up,slow down,acceleration,加速,5,business
+sustainable,able to be maintained,viable,unsustainable,sustainability,可持续的,6,business
+integrate,combine parts into a whole,merge,separate,integration;integrated,整合,5,business
+enhance,improve quality or value,improve,diminish,enhancement,增强,5,business
+competent,having necessary ability,capable,incompetent,competently;competence,胜任的,5,business
+proactive,creating change rather than reacting,forward-thinking,reactive,proactively,主动的,6,business
+meager,lacking in quantity or quality,scanty,abundant,meagerly;meagerness,贫乏的,6,academic
+impeccable,in accordance with standards,flawless,flawed,impeccably,无可挑剔的,7,academic
+inherent,existing as a natural part,intrinsic,extrinsic,inherently,固有的,6,academic
+mundane,lacking interest or excitement,ordinary,extraordinary,mundanely,平凡的,5,academic
+pivotal,of crucial importance,critical,trivial,pivotally,关键的,6,business
+lucrative,producing a great deal of profit,profitable,unprofitable,lucratively,有利可图的,6,business
+ambivalent,having mixed feelings,uncertain,certain,ambivalently;ambivalence,矛盾的,7,academic
+stipulate,demand or specify a requirement,specify,imply,stipulation,规定,7,academic
